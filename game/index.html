@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vowel Heist — steal the vowels back</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud" hidden>
+    <div class="hud-block"><span class="hud-label">SCORE</span><span id="hud-score" class="hud-value">0</span></div>
+    <div class="hud-block"><span class="hud-label">BEST</span><span id="hud-best" class="hud-value">0</span></div>
+    <div class="hud-block hud-clock">
+      <span class="hud-label">TIME</span>
+      <div class="clock-bar"><div id="clock-fill" class="clock-fill"></div></div>
+      <span id="hud-time" class="hud-value">3:00</span>
+    </div>
+    <div class="hud-block"><span class="hud-label">HEARTS</span><span id="hud-hearts" class="hud-value hearts">♥♥♥</span></div>
+    <div class="hud-block"><span class="hud-label">WORD</span><span id="hud-word" class="hud-value">1 / 8</span></div>
+  </header>
+
+  <main id="screen-title" class="screen">
+    <p class="kicker">A WORD-RESTORATION CAPER</p>
+    <h1>VOWEL<br>HEIST</h1>
+    <p class="story">Vex the Thief stole every vowel from the dictionary.<br>Steal them back — one word at a time.</p>
+    <div class="howto">
+      <div class="howto-col">
+        <h2>THE JOB</h2>
+        <p>Each word arrives with its vowels stolen — only the consonants are left. Read the clue, type the missing vowels back in, press <b>CHECK</b>.</p>
+      </div>
+      <div class="howto-col">
+        <h2>THE TWIST</h2>
+        <p>Any real word that fits the skeleton counts! If the skeleton spells C_T, then CAT, COT and CUT all score. Fool the Thief with a <b>sneaky restore</b> for a bonus.</p>
+      </div>
+      <div class="howto-col">
+        <h2>THE STAKES</h2>
+        <p>8 words, 3 minutes, 3 hearts. Each word gives you 3 keys — every wrong check breaks a key. Run out of keys or time on a word and you lose a heart.</p>
+      </div>
+    </div>
+    <button id="start-btn" class="big-btn" type="button">START THE HEIST</button>
+    <p class="controls">Type <b>A E I O U</b> to fill blanks · <b>ENTER</b> checks · <b>BACKSPACE</b> erases · click a blank to pick it · <b>P</b> pauses · <b>M</b> mutes · <b>SPACE</b> starts</p>
+    <p id="title-best" class="best-line"></p>
+  </main>
+
+  <main id="screen-play" class="screen" hidden>
+    <div class="clue-row">
+      <span id="clue-category" class="category">ANIMAL</span>
+      <span id="clue-text" class="clue">Small pet that purrs</span>
+    </div>
+    <div id="tiles" class="tiles" role="group" aria-label="Word skeleton"></div>
+    <div class="word-meta">
+      <span id="word-clock" class="word-clock">0:30</span>
+      <div class="word-clock-bar"><div id="word-clock-fill" class="word-clock-fill"></div></div>
+      <span id="keys" class="keys">KEYS ●●●</span>
+      <span id="streak" class="streak"></span>
+    </div>
+    <div id="vowel-row" class="vowel-row" role="group" aria-label="Vowel keys"></div>
+    <div class="action-row">
+      <button id="erase-btn" class="action-btn" type="button">⌫ ERASE</button>
+      <button id="check-btn" class="action-btn primary" type="button">✓ CHECK</button>
+    </div>
+    <p id="message" class="message" role="status"></p>
+  </main>
+
+  <main id="screen-over" class="screen" hidden>
+    <p id="end-kicker" class="kicker">THE HEIST IS OVER</p>
+    <h1 id="end-title">WORD HOARD<br>RESTORED!</h1>
+    <div class="grade-row"><span id="end-grade" class="grade">S</span><span id="end-line" class="grade-line">Master of Vowels!</span></div>
+    <p class="end-score">SCORE <b id="end-score">0</b></p>
+    <div class="stats">
+      <div class="stat"><span class="stat-value" id="stat-solved">0</span><span class="stat-label">WORDS RESTORED</span></div>
+      <div class="stat"><span class="stat-value" id="stat-perfect">0</span><span class="stat-label">PERFECT RESTORES</span></div>
+      <div class="stat"><span class="stat-value" id="stat-sneaky">0</span><span class="stat-label">SNEAKY RESTORES</span></div>
+      <div class="stat"><span class="stat-value" id="stat-streak">0</span><span class="stat-label">BEST STREAK</span></div>
+    </div>
+    <button id="again-btn" class="big-btn" type="button">PLAY AGAIN</button>
+    <p id="end-best" class="best-line"></p>
+  </main>
+
+  <div id="pause-veil" class="pause-veil" hidden>
+    <p class="pause-title">PAUSED</p>
+    <p class="pause-hint">Press P or SPACE to keep playing</p>
+  </div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
