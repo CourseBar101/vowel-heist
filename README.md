@@ -1,5 +1,9 @@
 # Vowel Heist — steal the vowels back
 
+[![make.fun competition](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/)
+[![make.fun rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/CourseBar101/vowel-heist/rank.svg)](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/)
+[![make.fun reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/CourseBar101/vowel-heist/reward.svg)](https://make.fun/c/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/)
+
 Vex the Thief stole every vowel from the dictionary. Each word arrives with
 only its consonants left: read the clue, type the missing vowels back in, and
 press CHECK to restore it.
